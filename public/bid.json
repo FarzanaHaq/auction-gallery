@@ -1,0 +1,56 @@
+ [
+      {
+        "id": 1,
+        "title": "Vintage Rolex Submariner",
+        "description": "Rare 1960s Rolex Submariner in excellent condition with original box and papers.",
+        "currentBidPrice": 12500.00,
+        "timeLeft": "2 days 4 hours",
+        "bidsCount": 14,
+        "image": "https://i.ibb.co.com/fG9VZ7T0/Bid4-min.png"
+      },
+      {
+        "id": 2,
+        "title": "Signed Picasso Lithograph",
+        "description": "Authentic signed lithograph by Pablo Picasso from his 1950s series, framed.",
+        "currentBidPrice": 8750.50,
+        "timeLeft": "1 day 12 hours",
+        "bidsCount": 8,
+        "image": "https://i.ibb.co.com/8gz4KFD0/Bid7-min.png"
+      },
+      {
+        "id": 3,
+        "title": "1957 Gibson Les Paul",
+        "description": "Vintage Gibson Les Paul electric guitar in sunburst finish, all original parts.",
+        "currentBidPrice": 32500.00,
+        "timeLeft": "3 days 6 hours",
+        "bidsCount": 22,
+        "image": "https://i.ibb.co.com/jZ52VCFF/Bid2-min.png"
+      },
+      {
+        "id": 4,
+        "title": "Rare First Edition Harry Potter",
+        "description": "First edition, first printing of Harry Potter and the Philosopher's Stone.",
+        "currentBidPrice": 15000.75,
+        "timeLeft": "5 hours 30 minutes",
+        "bidsCount": 31,
+        "image": "https://i.ibb.co.com/jvgRR2w0/Bid6-min.png"
+      },
+      {
+        "id": 5,
+        "title": "Antique Persian Rug",
+        "description": "19th century hand-woven Persian rug in excellent condition, 8x10 feet.",
+        "currentBidPrice": 4200.00,
+        "timeLeft": "1 day 8 hours",
+        "bidsCount": 5,
+        "image": "https://i.ibb.co.com/1tTN6Kmd/Bid5-min.png"
+      },
+      {
+        "id": 6,
+        "title": "Mint Condition Comic Book Collection",
+        "description": "Collection of 50 Golden Age comics including Superman #1 replica and rare issues.",
+        "currentBidPrice": 7800.25,
+        "timeLeft": "4 days 2 hours",
+        "bidsCount": 17,
+        "image": "https://i.ibb.co.com/0pCbJnVL/Bid3-min.png"
+      }
+    ]
